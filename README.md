@@ -72,7 +72,7 @@ Used seven semi-structured interviews, inductive thematic analysis and a survey 
 
 - **HULT Prize · 2nd Runner-Up** — UIU on-campus round, 2024. Team Lead.
 - **UIU CSE Project Show · 3rd Runner-Up** — SheSafe, Software Engineering Lab, Spring 2026.
-- **UIU merit scholarship · 50%** — Fall 2023, Spring 2024 and Spring 2026.
+- **UIU merit scholarship · 50%** — Fall 2023, Spring 2024, Spring 2026, and Summer 2026.
 
 ## The Bat-Signal
 
