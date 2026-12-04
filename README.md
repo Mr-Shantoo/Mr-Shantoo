@@ -78,4 +78,4 @@ Used seven semi-structured interviews, inductive thematic analysis and a survey 
 
 Open to AI/ML internships, research collaboration and software projects. Send the signal.
 
-[GitHub](https://github.com/Mr-Shantoo) · [LinkedIn](https://www.linkedin.com/in/md-mine-uddin/)
+ [LinkedIn](https://www.linkedin.com/in/md-mine-uddin/)
